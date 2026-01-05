@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buku Tamu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="judul"> 
+        <h1>PARFUM SCARLETT</h1>
+        <p>Tugas Dasar dasar komputasi</p>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="profil.html">Profil</a></li>
+            <li><a href="artikel.html">Artikel</a></li>
+            <li><a href="galery.html">Galery</a></li>
+            <li><a href="buku-tamu.html">Buku Tamu</a></li>
+        </ul>
+    </nav>
+    <h1 class="judul-buku-tamu">Buku Tamu</h1>
+    <div class="buku-tamu">
+        <form action="">
+            <div class="form-group">
+                <label for="nama">Nama Lengkap:</label>
+                <input type="text" id="nama" name="nama">
+            </div>
+
+            <div class="form-group">
+                <label>Jenis Kelamin:</label>
+                <div class="radio-group">
+                    <input type="radio" id="laki-laki" name="jenis-kelamin">
+                    <label for="laki-laki">Laki-laki</label>
+                    <input type="radio" id="perempuan" name="jenis-kelamin">
+                    <label for="perempuan">Perempuan</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="nama-alamat">Nama Alamat:</label>
+                <input type="text" id="nama-alamat" name="nama-alamat">
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email">
+            </div>
+
+            <div class="form-group">
+                <label>Aktif pada sosial media:</label>
+                <div class="checkbox-group">
+                    <input type="checkbox" id="instagram" name="sosmed" value="Instagram">
+                    <label for="instagram">Instagram</label>
+                    <input type="checkbox" id="twitter" name="sosmed" value="Twitter">
+                    <label for="twitter">Twitter</label>
+                    <input type="checkbox" id="facebook" name="sosmed" value="Facebook">
+                    <label for="facebook">Facebook</label>
+                    <input type="checkbox" id="tiktok" name="sosmed" value="Tiktok">
+                    <label for="tiktok">Tiktok</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="webku">Mengetahui webku dari:</label>
+                <select name="webku" id="webku">
+                    <option value="">Teman</option>
+                    <option value="">Instagram</option>
+                    <option value="">Google</option>
+                    <option value="">Youtube</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="pesan">Pesan:</label>
+                <textarea name="pesan" id="pesan" cols="30" rows="10"></textarea>
+            </div>
+
+            <button type="submit">Kirim</button>
+        </form>
+    </div>
+</body>
+</html>

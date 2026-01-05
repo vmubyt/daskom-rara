@@ -1,0 +1,213 @@
+*, html, body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.judul {
+    text-align: center;
+    margin: 10px;
+}
+
+/* Navigasi bar */
+
+nav {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    background-color: pink;
+    height: 50px;
+}
+
+ul {
+    display: flex;
+}
+
+li {
+    padding: 30px;
+    list-style-type: none;
+}
+
+a {
+  text-decoration: none;  
+  color: white;
+}
+
+nav ul li a:hover {
+    background-color: white;
+    color: black;
+    padding: 10px;
+}
+
+/* Home */
+
+.img-home {
+    width: 250px;
+    height: 250px;
+}
+
+/* Profil */
+
+.judul-profil {
+    text-align: center;
+}
+
+.profil {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 30px;
+    padding: 20px;
+    max-width: 800px;
+    margin: 20px auto;
+}
+
+.profil-img {
+    width: 250px;
+    height: 250px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.profil-data {
+    flex: 1;
+}
+
+.profil-tabel {
+    border-collapse: separate;
+    border-spacing: 0 10px;
+}
+
+.profil-tabel td {
+    padding: 8px 5px;
+    font-size: 16px;
+}
+
+.profil-tabel .label {
+    font-weight: bold;
+    text-align: left;
+    min-width: 80px;
+}
+
+.profil-tabel .titik-dua {
+    text-align: center;
+    padding: 8px 10px;
+}
+
+.profil-tabel .nilai {
+    text-align: left;
+}
+
+/* Artikel */
+
+.judul-artikel {
+    text-align: center;
+    margin: 20px;
+}
+
+.kotak-artikel {
+    border: 1px solid black;
+    padding: 20px;
+    margin: 20px;
+}
+
+.artikel-black {
+    color: black;
+}
+
+.artikel-hitam {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.kotak-artikel {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.artikel-content {
+    flex: 1;
+}
+
+.artikel-img {
+    flex-shrink: 0;
+}
+
+.artikel-img img {
+    width: 250px;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* Gallery */
+
+.judul-galery {
+    text-align: center;
+    margin: 20px;
+}
+
+.galery-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.kotak-galery {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    width: 250px;
+    cursor: pointer;
+}
+
+.kotak-galery:hover {
+    border: 1px solid black;
+}
+
+.kotak-galery a {
+    width: 100%;
+}
+
+.kotak-galery img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.galery-deskripsi {
+    text-align: center;
+    margin-top: 10px;
+    font-size: 14px;
+    color: #333;
+}
+
+/* Buku Tamu */
+
+.judul-buku-tamu {
+    text-align: center;
+    margin: 20px;
+}
+
+form {
+    margin-left: 10px;
+
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 10px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    max-width: 300px;
+}
